@@ -1,3 +1,6 @@
-let str = "Hello";
-let str2 = "Single quotes are ok too";
-let phrase = `can embed another ${str}`;
+let a = 1;
+let b = 3;
+
+let result = a + b < 4 ? "Below" : "Over";
+console.log(result);
+console.log(typeof alert(1));
