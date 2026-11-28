@@ -1,6 +1,16 @@
-let a = 1;
-let b = 3;
+function showPrime(n) {
+  for (let i = 2; i < n; i++) {
+    if (!isPrime(i)) continue;
+    console.log(i);
+  }
+}
 
-let result = a + b < 4 ? "Below" : "Over";
-console.log(result);
-console.log(typeof alert(1));
+function isPrime(n) {
+  for (let i = 2; i < n; i++) {
+    if (n % i == 0) return false;
+  }
+  return true;
+}
+
+let double = (n) => n * 2;
+console.log(typeof (1 + "2"));
