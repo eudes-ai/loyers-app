@@ -1,16 +1,18 @@
-function showPrime(n) {
-  for (let i = 2; i < n; i++) {
-    if (!isPrime(i)) continue;
-    console.log(i);
-  }
+"use strict";
+let people = {
+  nom: "Jean",
+  age: 30,
+};
+people.isAdmin = true;
+console.log(people);
+delete people.age;
+console.log(people);
+people["age"] = 30;
+console.log(people);
+people["age"] = 45;
+console.log(people);
+console.log("mmoney" in people); // "in" verifie si la key exist et retourne true ou false
+for (let key in people) {
+  console.log(`${key} : ${people[key]}`);
 }
-
-function isPrime(n) {
-  for (let i = 2; i < n; i++) {
-    if (n % i == 0) return false;
-  }
-  return true;
-}
-
-let double = (n) => n * 2;
-console.log(typeof (1 + "2"));
+console.log(people.age);
