@@ -1,17 +1,15 @@
-function User(name) {
-  // this = {}
-  this.name = name;
-  this.isAdmin = false;
-  this.sayHi = function () {
-    console.log(`My name is : ${this.name}`);
-  };
+const loyers = [250, 500, 866, 1500];
+const loyers2 = [];
 
-  // return this;
+function totalLoyer(tableau) {
+  if (tableau == null) return 0;
+  let sum = 0;
+
+  for (let i = 0; i < tableau.length; i++) {
+    sum += tableau[i];
+  }
+  return sum;
 }
 
-let user = new User("jean");
-console.log(user);
-console.log(user.date ?? user.name); // "?." retourne "undefined" si l'élement à gauche est undefined ou null
-
-let id = Symbol("id");
-console.log(id.toString());
+console.log(totalLoyer(loyers));
+console.log(totalLoyer(loyers2));
