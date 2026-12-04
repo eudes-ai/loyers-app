@@ -18,15 +18,17 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 ## Phase 1 : Fondations
 
 ### Semaine 1 : JavaScript, partie 1
+
 - [x] J1 : setup, variables, types, conversions
 - [x] J2 : conditions, boucles, fonctions
-- [ ] J3 : tableaux, `map` / `filter` / `find`, `totalLoyers` (objets faits)
+- [x] J3 : tableaux, `map` / `filter` / `find`, `totalLoyers` (objets faits)
 - [ ] J4 : `reduce`, destructuring, spread, `sort`, début de `loyers.js`
 - [ ] J5 : fin du livrable `loyers.js`, relecture, README
 
 **Livrable :** script Node `loyers.js` (biens, locataires, paiements en dur) qui affiche, pour un mois donné, le statut de chaque locataire, la liste des impayés, le total encaissé et le total manquant.
 
 ### Semaine 2 : JavaScript, partie 2
+
 - [ ] J1 : modules (`import` / `export`), découper le code en fichiers
 - [ ] J2 : callbacks, Promises
 - [ ] J3 : `async` / `await`, `try` / `catch`
@@ -36,6 +38,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 **Livrable :** script qui récupère des données d'une API publique, les transforme et les affiche, avec gestion d'erreurs.
 
 ### Semaine 3 : TypeScript
+
 - [ ] J1 : installation, types de base, premières erreurs du compilateur
 - [ ] J2 : `interface` et `type`, unions, propriétés optionnelles
 - [ ] J3 : typer fonctions, tableaux, objets
@@ -47,6 +50,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 ## Phase 2 : React
 
 ### Semaine 4 : React, les bases
+
 - [ ] J1 : setup Vite + TypeScript, JSX, composants, props
 - [ ] J2 : `useState`, événements
 - [ ] J3 : listes et `key`, rendu conditionnel
@@ -56,6 +60,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 **Livrable :** app web avec liste des biens, formulaire d'ajout, filtre. Données en mémoire.
 
 ### Semaine 5 : React, aller plus loin
+
 - [ ] J1 : `useEffect`
 - [ ] J2 : "You Might Not Need an Effect", cas où l'éviter
 - [ ] J3 : hooks personnalisés
@@ -67,6 +72,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 ## Phase 3 : React Native
 
 ### Semaine 6 : React Native et Expo
+
 - [ ] J1 : setup Expo, Expo Go sur le téléphone, composants de base
 - [ ] J2 : `StyleSheet`, Flexbox
 - [ ] J3 : `FlatList`, `TextInput`, `Pressable`
@@ -76,6 +82,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 **Livrable :** l'app de la semaine 5 refaite en React Native, sur le téléphone.
 
 ### Semaine 7 : navigation, formulaires, structure
+
 - [ ] J1 : Expo Router : routes par fichiers, onglets, piles
 - [ ] J2 : paramètres dynamiques, écrans détail
 - [ ] J3 : React Hook Form + Zod
@@ -87,6 +94,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 ## Phase 4 : Backend et métier
 
 ### Semaine 8 : Supabase
+
 - [ ] J1 : projet Supabase, client JS, variables d'environnement
 - [ ] J2 : auth email / mot de passe, session persistante
 - [ ] J3 : modélisation SQL (`biens`, `locataires`, `paiements`), routes protégées
@@ -96,6 +104,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 **Livrable :** connexion, CRUD persisté, RLS testée avec deux comptes différents.
 
 ### Semaine 9 : cœur métier
+
 - [ ] J1 : statut de paiement calculé, modèle de paiement
 - [ ] J2 : vue mensuelle des impayés
 - [ ] J3 : quittance PDF (`expo-print`, `expo-sharing`)
@@ -107,6 +116,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 ## Phase 5 : Finition
 
 ### Semaine 10 : qualité et déploiement
+
 - [ ] J1 : états vides, chargement, erreurs réseau
 - [ ] J2 : tests Jest sur la logique des statuts
 - [ ] J3 : EAS Build, build Android
