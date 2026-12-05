@@ -23,13 +23,13 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 - [x] J2 : conditions, boucles, fonctions
 - [x] J3 : tableaux, `map` / `filter` / `find`, `totalLoyers` (objets faits)
 - [x] J4 : `reduce`, destructuring, spread, `sort`, début de `loyers.js`
-- [ ] J5 : fin du livrable `loyers.js`, relecture, README
+- [x] J5 : fin du livrable `loyers.js`, relecture, README
 
 **Livrable :** script Node `loyers.js` (biens, locataires, paiements en dur) qui affiche, pour un mois donné, le statut de chaque locataire, la liste des impayés, le total encaissé et le total manquant.
 
 ### Semaine 2 : JavaScript, partie 2
 
-- [ ] J1 : modules (`import` / `export`), découper le code en fichiers
+- [x] J1 : modules (`import` / `export`), découper le code en fichiers
 - [ ] J2 : callbacks, Promises
 - [ ] J3 : `async` / `await`, `try` / `catch`
 - [ ] J4 : `fetch` et JSON, appel d'une API publique

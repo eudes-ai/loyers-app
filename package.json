@@ -1,0 +1,21 @@
+{
+  "name": "loyers-app",
+  "version": "1.0.0",
+  "description": "Application mobile de gestion de loyers (biens, locataires, paiements, quittances PDF). Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.",
+  "main": "hello.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eudes-ai/loyers-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/eudes-ai/loyers-app/issues"
+  },
+  "homepage": "https://github.com/eudes-ai/loyers-app#readme"
+}
