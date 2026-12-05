@@ -22,7 +22,7 @@ Projet d'apprentissage en 10 semaines, 20 h par semaine, en autodidacte.
 - [x] J1 : setup, variables, types, conversions
 - [x] J2 : conditions, boucles, fonctions
 - [x] J3 : tableaux, `map` / `filter` / `find`, `totalLoyers` (objets faits)
-- [ ] J4 : `reduce`, destructuring, spread, `sort`, début de `loyers.js`
+- [x] J4 : `reduce`, destructuring, spread, `sort`, début de `loyers.js`
 - [ ] J5 : fin du livrable `loyers.js`, relecture, README
 
 **Livrable :** script Node `loyers.js` (biens, locataires, paiements en dur) qui affiche, pour un mois donné, le statut de chaque locataire, la liste des impayés, le total encaissé et le total manquant.
