@@ -1,9 +1,15 @@
-// exo0
-console.log("A"); // premier
-setTimeout(() => console.log("B"), 10); //sixième
-Promise.resolve().then(() => console.log("C")); //troisième
-Promise.resolve().then(() => {
-  console.log("D"); //quatrième
-  setTimeout(() => console.log("E"), 0); //cinquième
-});
-console.log("F"); //deuxième
+function attendre(ms) {
+  return new Promise(function (resolve, reject) {
+    if (typeof ms !== "number" || ms < 0 || Number.isNaN(ms)) {
+      reject(new Error("Le temps n'est pas conforme à la norme"));
+      return;
+    } else {
+      setTimeout(() => {
+        resolve("fini");
+      }, ms);
+    }
+  });
+}
+
+await attendre(5000);
+console.log("Terminé");
